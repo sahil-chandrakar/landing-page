@@ -1,0 +1,589 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Aktifo-A Book" !important;
+}
+
+body {
+    color: #111;
+    background: #fff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    /* display: grid; */
+    /* grid-template-columns: repeat(4, 1fr); */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 40px;
+    width: 100%;
+    min-height: 100vh;
+    /*min-height:100vh*/
+    padding: 40px;
+    background: url(image/banner2x.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+/* --- Left Content Container --- */
+.container .left-container {
+    max-width: 550px;
+    flex: 1 1 500px;
+    /* Allows container to grow and shrink */
+}
+
+.left-container figure img {
+    max-width: 200px;
+    margin-bottom: 40px;
+    margin-top: 0;
+}
+
+.left-container article h2 {
+    font-size: 1.9em;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.left-container article p {
+    font-size: 1.1rem;
+    color: #292929;
+    margin-bottom: 30px;
+}
+
+.left-container .logo {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 40px;
+    margin-left: 15px;
+}
+
+.left-container .logo div {
+    text-align: center;
+}
+
+.left-container .logo div img {
+    width: 50px;
+    height: 50px;
+    background-color: #292929;
+    border-radius: 50%;
+    padding: 12px;
+    object-fit: contain;
+}
+
+.left-container .logo div p {
+    font-size: 14px;
+    /* margin-top: 4px; */
+}
+
+/* --- Right Form Container --- */
+.right-container {
+    max-width: 500px;
+    width: 100%;
+    flex: 1 1 450px;
+    /* it will allowed to grow and shrink */
+    margin: 0;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    box-shadow: 0px 14px 27px #00000017;
+}
+
+.card h2 {
+    /* margin: 0 0 5px 0; */
+    color: #333;
+    font-size: 1.8em;
+}
+
+.card p {
+    margin: 0 0 20px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* grid-template-columns: 1fr 400px 60px; */
+    gap: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    /* color: red; */
+    color: #444;
+}
+
+input,
+select,
+textarea {
+    /* width: 500px; */
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.full-width {
+    grid-column: span 2;
+    /* amking it two take full space */
+}
+
+button {
+    background: #F26621;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    /* border: 1px solid black; */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #d65a12;
+}
+
+.checkbox-group {
+    display: flex;
+    gap: 10px;
+    align-items: start;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    color: #555;
+    font-size: 13px;
+}
+
+/* --- Responsive Media Queries --- */
+/* tablet and smaller dsektops */
+@media only screen and (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .left-container .logo {
+        justify-content: center;
+        margin: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        background: none;
+    }
+
+    .left-container {
+        position: relative;
+    }
+
+    .left-container article h2 {
+        font-size: 1.6em;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+
+    .left-container .logo {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+}
+
+/* second section of the page */
+/* desktop */
+.inq-section {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 40px;
+    width: 100%;
+    min-height: 100vh;
+    background: url('image/Group\ 218@2x.png') no-repeat;
+    background-size: cover;
+    background-position: right;
+    padding: 40px 0;
+    box-sizing: border-box;
+}
+
+.inq-section .inq-container {
+    margin-left: 10%;
+    max-width: 500px;
+}
+
+.inq-container div {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.inq-container div h2 {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.inq-container>div p {
+    margin-bottom: 20px;
+}
+
+.inq-container div>h4 {
+    margin-bottom: 10px;
+}
+
+.inq-container div ul {
+    padding-left: 20px;
+}
+
+.inq-container div ul li {
+    padding: 10px 0;
+}
+
+.inq-container button {
+    margin-top: 30px;
+    width: 200px;
+    letter-spacing: 2px;
+    background: #F26621;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.inq-container button:hover {
+    background: #d65a12;
+}
+
+/* --- Responsiveness for Section 2 --- */
+@media (max-width: 1372px) {
+    .inq-section {
+        background: url("image/Mask\ Group\ 1@2x-mobile.png");
+        background-position: center right;
+        justify-content: center;
+        background-repeat: no-repeat;
+        text-align: center;
+    }
+
+    .inq-section .inq-container {
+        margin: 0;
+        padding: 0 40px;
+        /* width: 600px; */
+        max-width: 600px;
+    }
+
+    .inq-container div ul {
+        text-align: left;
+    }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+    .inq-section {
+        background-position: center center;
+        min-height: auto;
+        /* padding-left: 50px; */
+        padding: 60px 20px;
+    }
+
+    .inq-section .inq-container {
+        padding: 0 20px;
+    }
+
+    .inq-container div ul {
+        padding-left: 0;
+        list-style-position: inside;
+    }
+
+    .inq-container button {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+/* third section css startef */
+.why-us-section {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    /* height: 100vh; */
+    min-height: 90vh;
+    background-color: #ffffff;
+}
+
+.why-us-image {
+    flex: 1 1 45%;
+    min-width: 350px;
+    background-color: #f0f0f0;
+}
+
+.why-us-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover !important;
+    /* display: block; */
+    /* object-fit: contain; */
+    /* padding: 10px; */
+}
+
+.why-us-content {
+    flex: 1 1 55%;
+    padding: 60px 5%;
+    /* display: grid; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.why-us-content h2 {
+    font-size: 2.5em;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.why-us-list {
+    list-style: none;
+    padding: 0;
+    /*i give it 0 padding to reduce the extra spoace */
+    margin: 0;
+}
+
+.why-us-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.icon-container {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-container img {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+    /* border-radius: 50%; */
+}
+
+.text-content h3 {
+    font-size: 1.1em;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+.text-content p {
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin: 0;
+    color: #555;
+}
+
+.cta-button {
+    margin-top: 20px;
+    width: 240px;
+    letter-spacing: 1px;
+    background: #F26621;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #d65a12;
+}
+
+/* --- Responsive for Section 3 --- */
+@media (max-width: 1024px) {
+    .why-us-content {
+        padding: 40px 5%;
+    }
+
+    .why-us-content h2 {
+        font-size: 2.2em;
+    }
+}
+
+@media (max-width: 768px) {
+    .why-us-section {
+        /* flex-direction: column; */
+        flex-direction: column-reverse;
+    }
+
+    .why-us-image {
+        width: 100%;
+        max-height: 400px;
+        flex-basis: auto;
+    }
+
+    .why-us-content {
+        padding: 40px 20px;
+        flex-basis: auto;
+    }
+
+    .why-us-content h2 {
+        font-size: 2em;
+        text-align: center;
+    }
+
+    .cta-button {
+        width: 100%;
+        max-width: 350px;
+        align-self: center;
+    }
+}
+
+/* --------------------- Footer css Code ------------------------------------ */
+.footer-main {
+    background-color: #252525;
+    color: #ffffff;
+    padding: 60px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1 1 200px;
+}
+
+.footer-logo p {
+    font-size: 0.9em;
+    color: #aaa;
+    margin: 0 0 15px 0;
+}
+
+.footer-logo img {
+    max-width: 180px;
+    height: auto;
+}
+
+.footer-links h3 {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    color: #ffffff;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+    /* margin-top: 8px ; */
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #F26621;
+}
+
+.footer-links.secondary-links a {
+    color: #aaa;
+    font-size: 0.9em;
+}
+
+.footer-links.secondary-links a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-bottom p {
+    font-size: 0.8em;
+    color: #999;
+    margin: 0;
+}
+
+/* --- Responsive for Footer --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-col {
+        flex-basis: auto;
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    .footer-links ul {
+        text-align: center;
+    }
+}
